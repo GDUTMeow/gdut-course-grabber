@@ -10,6 +10,9 @@ from gdut_course_grabber import application
 
 def main() -> None:
     logging.basicConfig(level=logging.INFO)
+    # httpx 的 INFO 日志会打印完整请求 URL；统一认证请求的查询参数里包含账号、ticket
+    # 以及加密后的密码，不能默认写进控制台/日志。
+    logging.getLogger("httpx").setLevel(logging.WARNING)
 
     parser = argparse.ArgumentParser()
     parser.add_argument("--port", "-p", help="port to bind", type=int, required=False, default=0)

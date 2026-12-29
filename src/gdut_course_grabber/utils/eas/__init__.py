@@ -15,6 +15,7 @@ from pydantic import TypeAdapter
 from gdut_course_grabber.models import Account
 from gdut_course_grabber.models import Course as CourseModel
 from gdut_course_grabber.models import Lesson as LessonModel
+from gdut_course_grabber.utils.proxy import normalize_no_proxy
 
 from ._types import Course, Lesson
 
@@ -145,6 +146,8 @@ class EasClient:
             account (Account): 用于访问教务系统的帐户。
         """
 
+        # 避免 NO_PROXY 中的 [::1] 写法让 httpx 在创建客户端时直接抛 InvalidURL
+        normalize_no_proxy()
         self._portal = LoginClient()
         self._base = AcademicAffairsOfficeClient(self._portal)
         self._account = account
