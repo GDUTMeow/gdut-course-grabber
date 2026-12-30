@@ -55,7 +55,7 @@ body:
     id: logs
     attributes:
       label: 日志
-      description: 请将你的日志贴于此处，若日志过长，请使用 [GitHub Gist](https://gist.github.com/) 或其他方式上传，并在此处留下链接
+      description: 请将你的日志贴于此处，若日志过长，请使用 [GitHub Gist](https://gist.github.com/) 或其他方式上传，并在此处留下链接。请注意个人信息保护，并采取适当的脱敏措施后再上传
     validations:
       required: true
 

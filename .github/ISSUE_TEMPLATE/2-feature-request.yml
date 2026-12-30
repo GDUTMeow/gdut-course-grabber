@@ -1,6 +1,6 @@
 name: 🚀 新功能请求
 description: 我有新的点子，想要在本程序内实现某种功能
-title: "[feat]: "
+title: "[Feat]: "
 labels: ["enhancement"]
 
 body:
