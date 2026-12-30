@@ -1,0 +1,67 @@
+name: 🐛 Bug 报告
+description: 我在使用过程中发现了一个 bug，希望能够得到修复
+title: "[Bug]: "
+labels: ["bug"]
+
+body:
+  - type: input
+    id: os
+    attributes:
+      label: 操作系统
+      description: 请输入你当前正在使用的操作系统
+      placeholder: Windows 11 / macOS 27 / Ubuntu 26.04 / etc.
+    validations:
+      required: true
+
+  - type: input
+    id: arch
+    attributes:
+      label: 系统架构
+      description: 请输入你当前正在使用的系统架构
+      placeholder: x86_64 / arm64 / etc.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本
+      description: 请输入你当前正在使用的 gdut-course-grabber 的版本，如果是从 Action 下载的 artifact，请填写 Action 构建的链接
+      placeholder: v3.0.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 请告诉我们如何复现你所发现的 Bug，越详细越好
+      placeholder: |
+        1. 点击 xxx
+        2. 输入 xxx
+        3. 出现 xxx
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+      description: 请告诉我们你期望这里的行为表现应该是怎么样的
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志
+      description: 请将你的日志贴于此处，若日志过长，请使用 [GitHub Gist](https://gist.github.com/) 或其他方式上传，并在此处留下链接
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 其他信息
+      description: 如果你有其他想要补充的信息，请在此处填写
+

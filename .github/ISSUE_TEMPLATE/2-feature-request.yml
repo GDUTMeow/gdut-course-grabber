@@ -1,0 +1,47 @@
+name: 🚀 新功能请求
+description: 我有新的点子，想要在本程序内实现某种功能
+title: "[feat]: "
+labels: ["enhancement"]
+
+body:
+  - type: checkboxes
+    id: type
+    attributes:
+      label: 功能类型
+      description: 请选择你想要实现的功能类型所属的部分
+      options:
+        - label: 前端
+          value: frontend
+        - label: 后端
+          value: backend
+        - label: 其他 (请做出说明)
+          value: other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 功能描述
+      description: 请详细描述你想要实现的功能，越详细越好
+      placeholder: |
+        1. 此功能的作用是什么
+        2. 此功能的使用场景是什么
+        3. 此功能可以通过什么方式实现
+        4. etc.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+      description: 请告诉我们你期望此新功能的表现是怎么样的
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 其他补充
+      description: 如果你有其他想要补充的内容，请在此处填写
