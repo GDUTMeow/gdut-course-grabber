@@ -23,13 +23,21 @@ body:
       required: true
 
   - type: input
+    id: docker_image
+    attributes:
+      label: Docker 镜像
+      description: 请输入你当前正在使用的 Docker 镜像，如果不是通过 Docker 运行的，请留空
+    validations:
+      required: false
+
+  - type: input
     id: version
     attributes:
       label: 软件版本
-      description: 请输入你当前正在使用的 gdut-course-grabber 的版本，如果是从 Action 下载的 artifact，请填写 Action 构建的链接
+      description: 请输入你当前正在使用的 gdut-course-grabber 的版本，如果是从 Action 下载的 artifact，请填写 Action 构建的链接；使用 Docker 镜像运行的请留空
       placeholder: v3.0.0
     validations:
-      required: true
+      required: false
 
   - type: textarea
     id: reproduce
